@@ -1,0 +1,6 @@
+{
+  "name": "Win11 Safe-Clean & Audit",
+  "description": "Lauffähiges Python-Tool mit Dark-Mode-GUI für Windows 11: Safe Temp-Clean (>24h), schreibgeschützter Autostart-Inspektor, winget-Update-Check und SFC/DISM-Integritätsprüfung ohne Registry-Eingriffe.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

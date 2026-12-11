@@ -1,0 +1,24 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Workspace & browser test artifacts
+.aistudio/
+.playwright-cli/
+
+# Python artifacts & exported logs
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+win11_safe_clean_log*.txt
+
+# Local editor/IDE settings
+.vscode/
+.idea/
+Thumbs.db
